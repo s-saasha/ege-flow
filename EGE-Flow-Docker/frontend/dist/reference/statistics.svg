@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<title>08-1 Статистика · 1280</title>
+<rect id="Фон" x="0" y="0" width="1280" height="800" fill="#F4F1EA"/>
+<g id="Шапка-1909">
+<rect id="Фон шапки-1898" x="0" y="0" width="1280" height="64" rx="0" fill="#FFFFFF"/>
+<line id="line-1899" x1="0" y1="64" x2="1280" y2="64" stroke="#D6D1C4" stroke-width="1"/>
+<circle id="Логотип-знак-1900" cx="48" cy="32" r="14" fill="#14213D"/>
+<text id="E-1901" x="48" y="37" font-family="Inter" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">E</text>
+<text id="Логотип-1902" x="72" y="39" font-family="Inter" font-size="20" font-weight="700" fill="#14213D" text-anchor="start">EGE-Flow</text>
+<text id="Предметы-1903" x="900" y="39" font-family="Inter" font-size="16" font-weight="500" fill="#4B5563" text-anchor="start">Предметы</text>
+<text id="Статистика-1904" x="1020" y="39" font-family="Inter" font-size="16" font-weight="600" fill="#14213D" text-anchor="start">Статистика</text>
+<rect id="Подчёркивание-1905" x="1020" y="60" width="92.0" height="4" rx="2" fill="#14213D"/>
+<g id="Кнопка «Выйти»-1908">
+<rect id="Фон кнопки-1906" x="1144" y="12" width="96" height="40" rx="8" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+<text id="Подпись-1907" x="1192.0" y="38.0" font-family="Inter" font-size="16" font-weight="600" fill="#14213D" text-anchor="middle">Выйти</text>
+</g>
+</g>
+<text id="Моя статистика-1910" x="48" y="116" font-family="Inter" font-size="28" font-weight="700" fill="#14213D" text-anchor="start">Моя статистика</text>
+<g id="Переключатель предметов-1915">
+<rect id="rect-1911" x="892" y="88" width="340" height="44" rx="22" fill="#FFFFFF" stroke="#D6D1C4" stroke-width="1"/>
+<rect id="rect-1912" x="896" y="92" width="166" height="36" rx="18" fill="#14213D"/>
+<text id="Математика-1913" x="979" y="116" font-family="Inter" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Математика</text>
+<text id="Информатика-1914" x="1149" y="116" font-family="Inter" font-size="15" font-weight="600" fill="#4B5563" text-anchor="middle">Информатика</text>
+</g>
+<rect id="Прогресс по темам-1916" x="48" y="156" width="700" height="330" rx="12" fill="#FFFFFF" stroke="#D6D1C4" stroke-width="1"/>
+<text id="Прогресс по темам-1917" x="80" y="196" font-family="Inter" font-size="20" font-weight="700" fill="#14213D" text-anchor="start">Прогресс по темам</text>
+<g id="Тема Уравнения-1922">
+<text id="Уравнения-1918" x="80" y="236" font-family="Inter" font-size="16" font-weight="600" fill="#1F2937" text-anchor="start">Уравнения</text>
+<text id="решено 34 · верных 76 %-1919" x="716" y="236" font-family="Inter" font-size="14" font-weight="500" fill="#4B5563" text-anchor="end">решено 34 · верных 76 %</text>
+<rect id="rect-1920" x="80" y="248" width="636" height="10" rx="5" fill="#E5E7EB"/>
+<rect id="rect-1921" x="80" y="248" width="483.36" height="10" rx="5" fill="#14213D"/>
+</g>
+<g id="Тема Производная-1927">
+<text id="Производная-1923" x="80" y="296" font-family="Inter" font-size="16" font-weight="600" fill="#1F2937" text-anchor="start">Производная</text>
+<text id="решено 18 · верных 61 %-1924" x="716" y="296" font-family="Inter" font-size="14" font-weight="500" fill="#4B5563" text-anchor="end">решено 18 · верных 61 %</text>
+<rect id="rect-1925" x="80" y="308" width="636" height="10" rx="5" fill="#E5E7EB"/>
+<rect id="rect-1926" x="80" y="308" width="387.96" height="10" rx="5" fill="#14213D"/>
+</g>
+<g id="Тема Теория вероятностей-1932">
+<text id="Теория вероятностей-1928" x="80" y="356" font-family="Inter" font-size="16" font-weight="600" fill="#1F2937" text-anchor="start">Теория вероятностей</text>
+<text id="решено 12 · верных 42 %-1929" x="716" y="356" font-family="Inter" font-size="14" font-weight="500" fill="#4B5563" text-anchor="end">решено 12 · верных 42 %</text>
+<rect id="rect-1930" x="80" y="368" width="636" height="10" rx="5" fill="#E5E7EB"/>
+<rect id="rect-1931" x="80" y="368" width="267.12" height="10" rx="5" fill="#14213D"/>
+</g>
+<g id="Тема Планиметрия-1937">
+<text id="Планиметрия-1933" x="80" y="416" font-family="Inter" font-size="16" font-weight="600" fill="#1F2937" text-anchor="start">Планиметрия</text>
+<text id="решено 6 · верных 50 %-1934" x="716" y="416" font-family="Inter" font-size="14" font-weight="500" fill="#4B5563" text-anchor="end">решено 6 · верных 50 %</text>
+<rect id="rect-1935" x="80" y="428" width="636" height="10" rx="5" fill="#E5E7EB"/>
+<rect id="rect-1936" x="80" y="428" width="318.0" height="10" rx="5" fill="#14213D"/>
+</g>
+<rect id="Игры EGE-Rush-1938" x="772" y="156" width="460" height="330" rx="12" fill="#FFFFFF" stroke="#D6D1C4" stroke-width="1"/>
+<text id="Игры EGE-Rush-1939" x="804" y="196" font-family="Inter" font-size="20" font-weight="700" fill="#14213D" text-anchor="start">Игры EGE-Rush</text>
+<g id="Игра Производная-1943">
+<text id="Производная-1940" x="804" y="240" font-family="Inter" font-size="16" font-weight="600" fill="#1F2937" text-anchor="start">Производная</text>
+<text id="рекорд 31 · последняя иг-1941" x="804" y="264" font-family="Inter" font-size="14" font-weight="400" fill="#4B5563" text-anchor="start">рекорд 31 · последняя игра 24</text>
+<line id="line-1942" x1="804" y1="280" x2="1200" y2="280" stroke="#D6D1C4" stroke-width="1"/>
+</g>
+<g id="Игра Уравнения-1947">
+<text id="Уравнения-1944" x="804" y="304" font-family="Inter" font-size="16" font-weight="600" fill="#1F2937" text-anchor="start">Уравнения</text>
+<text id="рекорд 18 · последняя иг-1945" x="804" y="328" font-family="Inter" font-size="14" font-weight="400" fill="#4B5563" text-anchor="start">рекорд 18 · последняя игра 18</text>
+<line id="line-1946" x1="804" y1="344" x2="1200" y2="344" stroke="#D6D1C4" stroke-width="1"/>
+</g>
+<g id="Игра Планиметрия-1951">
+<text id="Планиметрия-1948" x="804" y="368" font-family="Inter" font-size="16" font-weight="600" fill="#1F2937" text-anchor="start">Планиметрия</text>
+<text id="рекорд 9 · последняя игр-1949" x="804" y="392" font-family="Inter" font-size="14" font-weight="400" fill="#4B5563" text-anchor="start">рекорд 9 · последняя игра 5</text>
+<line id="line-1950" x1="804" y1="408" x2="1200" y2="408" stroke="#D6D1C4" stroke-width="1"/>
+</g>
+<rect id="История попыток-1952" x="48" y="510" width="1184" height="260" rx="12" fill="#FFFFFF" stroke="#D6D1C4" stroke-width="1"/>
+<text id="История попыток-1953" x="80" y="550" font-family="Inter" font-size="20" font-weight="700" fill="#14213D" text-anchor="start">История попыток</text>
+<text id="Дата-1954" x="80" y="586" font-family="Inter" font-size="14" font-weight="700" fill="#4B5563" text-anchor="start">Дата</text>
+<text id="Вид-1955" x="240" y="586" font-family="Inter" font-size="14" font-weight="700" fill="#4B5563" text-anchor="start">Вид</text>
+<text id="Первичные баллы-1956" x="560" y="586" font-family="Inter" font-size="14" font-weight="700" fill="#4B5563" text-anchor="start">Первичные баллы</text>
+<text id="Выполнено-1957" x="760" y="586" font-family="Inter" font-size="14" font-weight="700" fill="#4B5563" text-anchor="start">Выполнено</text>
+<text id="-1958" x="1200" y="586" font-family="Inter" font-size="14" font-weight="700" fill="#4B5563" text-anchor="start"></text>
+<g id="Попытка 1-1967">
+<line id="line-1959" x1="72" y1="600" x2="1208" y2="600" stroke="#D6D1C4" stroke-width="1"/>
+<text id="30.10.2026-1960" x="80" y="632" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">30.10.2026</text>
+<text id="Вариант ЕГЭ-1961" x="240" y="632" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">Вариант ЕГЭ</text>
+<text id="9 из 12-1962" x="560" y="632" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">9 из 12</text>
+<text id="75 %-1963" x="760" y="632" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">75 %</text>
+<g id="Кнопка «Открыть»-1966">
+<rect id="Фон кнопки-1964" x="1050" y="608" width="150" height="36" rx="8" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+<text id="Подпись-1965" x="1125.0" y="632.0" font-family="Inter" font-size="16" font-weight="600" fill="#14213D" text-anchor="middle">Открыть</text>
+</g>
+</g>
+<g id="Попытка 2 [предложение]-1976">
+<line id="line-1968" x1="72" y1="652" x2="1208" y2="652" stroke="#D6D1C4" stroke-width="1"/>
+<text id="30.10.2026-1969" x="80" y="684" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">30.10.2026</text>
+<text id="Вариант ЕГЭ-1970" x="240" y="684" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">Вариант ЕГЭ</text>
+<text id="—-1971" x="560" y="684" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">—</text>
+<text id="не завершена-1972" x="760" y="684" font-family="Inter" font-size="15" font-weight="600" fill="#B45309" text-anchor="start">не завершена</text>
+<g id="Кнопка «Продолжить»-1975">
+<rect id="Фон кнопки-1973" x="1050" y="660" width="150" height="36" rx="8" fill="#14213D"/>
+<text id="Подпись-1974" x="1125.0" y="684.0" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Продолжить</text>
+</g>
+</g>
+<g id="Попытка 3-1985">
+<line id="line-1977" x1="72" y1="704" x2="1208" y2="704" stroke="#D6D1C4" stroke-width="1"/>
+<text id="29.10.2026-1978" x="80" y="736" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">29.10.2026</text>
+<text id="Тренировка · Производная-1979" x="240" y="736" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">Тренировка · Производная</text>
+<text id="8 из 10-1980" x="560" y="736" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">8 из 10</text>
+<text id="80 %-1981" x="760" y="736" font-family="Inter" font-size="15" font-weight="500" fill="#1F2937" text-anchor="start">80 %</text>
+<g id="Кнопка «Открыть»-1984">
+<rect id="Фон кнопки-1982" x="1050" y="712" width="150" height="36" rx="8" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+<text id="Подпись-1983" x="1125.0" y="736.0" font-family="Inter" font-size="16" font-weight="600" fill="#14213D" text-anchor="middle">Открыть</text>
+</g>
+</g><g id="Служебная подпись (скрыть перед показом)-1987">
+<text id="Экран 8 · FR-060, FR-061-1986" x="1264" y="786" font-family="Inter" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end">Экран 8 · FR-060, FR-061 · незавершённые попытки [предложение]</text>
+</g>
+</svg>
