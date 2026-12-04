@@ -1,0 +1,2245 @@
+[
+  {
+    "id": 100010,
+    "subject_id": 1,
+    "topic_id": 201,
+    "exam_number": 1,
+    "text": "Планиметрия",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "61",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100010.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-1-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "7.1"
+      ],
+      "skill_codes": [],
+      "section": "Планиметрия",
+      "block": null
+    }
+  },
+  {
+    "id": 100011,
+    "subject_id": 1,
+    "topic_id": 201,
+    "exam_number": 1,
+    "text": "Планиметрия",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "18",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100011.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-1-example-2",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "7.1"
+      ],
+      "skill_codes": [],
+      "section": "Планиметрия",
+      "block": null
+    }
+  },
+  {
+    "id": 100020,
+    "subject_id": 1,
+    "topic_id": 202,
+    "exam_number": 2,
+    "text": "Векторы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "12",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100020.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-2-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "7.5"
+      ],
+      "skill_codes": [],
+      "section": "Векторы",
+      "block": null
+    }
+  },
+  {
+    "id": 100021,
+    "subject_id": 1,
+    "topic_id": 202,
+    "exam_number": 2,
+    "text": "Векторы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "13",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100021.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-2-example-2",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "7.5"
+      ],
+      "skill_codes": [],
+      "section": "Векторы",
+      "block": null
+    }
+  },
+  {
+    "id": 100030,
+    "subject_id": 1,
+    "topic_id": 203,
+    "exam_number": 3,
+    "text": "Стереометрия",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "1.125",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100030.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-3-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "7.4"
+      ],
+      "skill_codes": [],
+      "section": "Стереометрия",
+      "block": null
+    }
+  },
+  {
+    "id": 100031,
+    "subject_id": 1,
+    "topic_id": 203,
+    "exam_number": 3,
+    "text": "Стереометрия",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "36",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100031.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-3-example-2",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "7.4"
+      ],
+      "skill_codes": [],
+      "section": "Стереометрия",
+      "block": null
+    }
+  },
+  {
+    "id": 100040,
+    "subject_id": 1,
+    "topic_id": 204,
+    "exam_number": 4,
+    "text": "Вероятность: базовый уровень",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "0.1",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100040.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-4-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "6.2"
+      ],
+      "skill_codes": [],
+      "section": "Вероятность: базовый уровень",
+      "block": null
+    }
+  },
+  {
+    "id": 100041,
+    "subject_id": 1,
+    "topic_id": 204,
+    "exam_number": 4,
+    "text": "Вероятность: базовый уровень",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "0.38",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100041.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-4-example-2",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "6.2"
+      ],
+      "skill_codes": [],
+      "section": "Вероятность: базовый уровень",
+      "block": null
+    }
+  },
+  {
+    "id": 100050,
+    "subject_id": 1,
+    "topic_id": 205,
+    "exam_number": 5,
+    "text": "Вероятность: повышенный уровень",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "0.657",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100050.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-5-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "6.2"
+      ],
+      "skill_codes": [],
+      "section": "Вероятность: повышенный уровень",
+      "block": null
+    }
+  },
+  {
+    "id": 100051,
+    "subject_id": 1,
+    "topic_id": 205,
+    "exam_number": 5,
+    "text": "Вероятность: повышенный уровень",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "0.15",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100051.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-5-example-2",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "6.2"
+      ],
+      "skill_codes": [],
+      "section": "Вероятность: повышенный уровень",
+      "block": null
+    }
+  },
+  {
+    "id": 100060,
+    "subject_id": 1,
+    "topic_id": 206,
+    "exam_number": 6,
+    "text": "Уравнения",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "7",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100060.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-6-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "2.4"
+      ],
+      "skill_codes": [],
+      "section": "Уравнения",
+      "block": null
+    }
+  },
+  {
+    "id": 100061,
+    "subject_id": 1,
+    "topic_id": 206,
+    "exam_number": 6,
+    "text": "Уравнения",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "7",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100061.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-6-example-2",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "2.4"
+      ],
+      "skill_codes": [],
+      "section": "Уравнения",
+      "block": null
+    }
+  },
+  {
+    "id": 100070,
+    "subject_id": 1,
+    "topic_id": 207,
+    "exam_number": 7,
+    "text": "Преобразование выражений",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "0.75",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100070.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-7-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.3"
+      ],
+      "skill_codes": [],
+      "section": "Преобразование выражений",
+      "block": null
+    }
+  },
+  {
+    "id": 100071,
+    "subject_id": 1,
+    "topic_id": 207,
+    "exam_number": 7,
+    "text": "Преобразование выражений",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "5",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100071.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-7-example-2",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.3"
+      ],
+      "skill_codes": [],
+      "section": "Преобразование выражений",
+      "block": null
+    }
+  },
+  {
+    "id": 100080,
+    "subject_id": 1,
+    "topic_id": 208,
+    "exam_number": 8,
+    "text": "Производная и графики",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "5",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100080.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-8-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "4.1"
+      ],
+      "skill_codes": [],
+      "section": "Производная и графики",
+      "block": null
+    }
+  },
+  {
+    "id": 100081,
+    "subject_id": 1,
+    "topic_id": 208,
+    "exam_number": 8,
+    "text": "Производная и графики",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "6",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100081.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-8-example-2",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "4.1"
+      ],
+      "skill_codes": [],
+      "section": "Производная и графики",
+      "block": null
+    }
+  },
+  {
+    "id": 100090,
+    "subject_id": 1,
+    "topic_id": 209,
+    "exam_number": 9,
+    "text": "Прикладная задача",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "45",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100090.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-9-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "2.4"
+      ],
+      "skill_codes": [],
+      "section": "Прикладная задача",
+      "block": null
+    }
+  },
+  {
+    "id": 100091,
+    "subject_id": 1,
+    "topic_id": 209,
+    "exam_number": 9,
+    "text": "Прикладная задача",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "5",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100091.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-9-example-2",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "2.4"
+      ],
+      "skill_codes": [],
+      "section": "Прикладная задача",
+      "block": null
+    }
+  },
+  {
+    "id": 100100,
+    "subject_id": 1,
+    "topic_id": 210,
+    "exam_number": 10,
+    "text": "Текстовая задача",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "19",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100100.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-10-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "2.1"
+      ],
+      "skill_codes": [],
+      "section": "Текстовая задача",
+      "block": null
+    }
+  },
+  {
+    "id": 100101,
+    "subject_id": 1,
+    "topic_id": 210,
+    "exam_number": 10,
+    "text": "Текстовая задача",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "15",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100101.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-10-example-2",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "2.1"
+      ],
+      "skill_codes": [],
+      "section": "Текстовая задача",
+      "block": null
+    }
+  },
+  {
+    "id": 100110,
+    "subject_id": 1,
+    "topic_id": 211,
+    "exam_number": 11,
+    "text": "Функции и графики",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "0.1",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100110.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-11-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "3.3"
+      ],
+      "skill_codes": [],
+      "section": "Функции и графики",
+      "block": null
+    }
+  },
+  {
+    "id": 100111,
+    "subject_id": 1,
+    "topic_id": 211,
+    "exam_number": 11,
+    "text": "Функции и графики",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "5",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100111.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-11-example-2",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "3.3"
+      ],
+      "skill_codes": [],
+      "section": "Функции и графики",
+      "block": null
+    }
+  },
+  {
+    "id": 100120,
+    "subject_id": 1,
+    "topic_id": 212,
+    "exam_number": 12,
+    "text": "Экстремумы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "5",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100120.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-12-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "4.2"
+      ],
+      "skill_codes": [],
+      "section": "Экстремумы",
+      "block": null
+    }
+  },
+  {
+    "id": 100121,
+    "subject_id": 1,
+    "topic_id": 212,
+    "exam_number": 12,
+    "text": "Экстремумы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "-6",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/100121.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+    "source_id": "math2026-line-12-example-2",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "4.2"
+      ],
+      "skill_codes": [],
+      "section": "Экстремумы",
+      "block": null
+    }
+  },
+  {
+    "id": 200010,
+    "subject_id": 2,
+    "topic_id": 301,
+    "exam_number": 1,
+    "text": "Модели и графы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "52",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200010.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-1-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.3.1"
+      ],
+      "skill_codes": [],
+      "section": "Модели и графы",
+      "block": null
+    }
+  },
+  {
+    "id": 200011,
+    "subject_id": 2,
+    "topic_id": 301,
+    "exam_number": 1,
+    "text": "Модели и графы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "38",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200011.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-1-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.3.1"
+      ],
+      "skill_codes": [],
+      "section": "Модели и графы",
+      "block": null
+    }
+  },
+  {
+    "id": 200020,
+    "subject_id": 2,
+    "topic_id": 302,
+    "exam_number": 2,
+    "text": "Таблицы истинности",
+    "type": "text",
+    "options": [],
+    "correct_answer": "zyxw",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200020.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-2-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.5.1"
+      ],
+      "skill_codes": [],
+      "section": "Таблицы истинности",
+      "block": null
+    }
+  },
+  {
+    "id": 200021,
+    "subject_id": 2,
+    "topic_id": 302,
+    "exam_number": 2,
+    "text": "Таблицы истинности",
+    "type": "text",
+    "options": [],
+    "correct_answer": "zywx",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200021.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-2-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.5.1"
+      ],
+      "skill_codes": [],
+      "section": "Таблицы истинности",
+      "block": null
+    }
+  },
+  {
+    "id": 200030,
+    "subject_id": 2,
+    "topic_id": 303,
+    "exam_number": 3,
+    "text": "Базы данных",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "133228",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200030.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-3-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "3.5.1"
+      ],
+      "skill_codes": [],
+      "section": "Базы данных",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 3 (ZIP)",
+        "url": "/exam-assets/inf2026-task3.zip"
+      }
+    ]
+  },
+  {
+    "id": 200031,
+    "subject_id": 2,
+    "topic_id": 303,
+    "exam_number": 3,
+    "text": "Базы данных",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "2550",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200031.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-3-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "3.5.1"
+      ],
+      "skill_codes": [],
+      "section": "Базы данных",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 3 (ZIP)",
+        "url": "/exam-assets/inf2025-task3.zip"
+      }
+    ]
+  },
+  {
+    "id": 200040,
+    "subject_id": 2,
+    "topic_id": 304,
+    "exam_number": 4,
+    "text": "Кодирование",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "16",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200040.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-4-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.1.2"
+      ],
+      "skill_codes": [],
+      "section": "Кодирование",
+      "block": null
+    }
+  },
+  {
+    "id": 200041,
+    "subject_id": 2,
+    "topic_id": 304,
+    "exam_number": 4,
+    "text": "Кодирование",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "1000",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200041.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-4-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.1.2"
+      ],
+      "skill_codes": [],
+      "section": "Кодирование",
+      "block": null
+    }
+  },
+  {
+    "id": 200050,
+    "subject_id": 2,
+    "topic_id": 305,
+    "exam_number": 5,
+    "text": "Алгоритмы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "26",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200050.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-5-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.6.3"
+      ],
+      "skill_codes": [],
+      "section": "Алгоритмы",
+      "block": null
+    }
+  },
+  {
+    "id": 200051,
+    "subject_id": 2,
+    "topic_id": 305,
+    "exam_number": 5,
+    "text": "Алгоритмы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "109",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200051.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-5-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.6.3"
+      ],
+      "skill_codes": [],
+      "section": "Алгоритмы",
+      "block": null
+    }
+  },
+  {
+    "id": 200060,
+    "subject_id": 2,
+    "topic_id": 306,
+    "exam_number": 6,
+    "text": "Исполнитель Черепаха",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "251",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200060.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-6-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.7.2"
+      ],
+      "skill_codes": [],
+      "section": "Исполнитель Черепаха",
+      "block": null
+    }
+  },
+  {
+    "id": 200061,
+    "subject_id": 2,
+    "topic_id": 306,
+    "exam_number": 6,
+    "text": "Исполнитель Черепаха",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "44",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200061.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-6-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.7.2"
+      ],
+      "skill_codes": [],
+      "section": "Исполнитель Черепаха",
+      "block": null
+    }
+  },
+  {
+    "id": 200070,
+    "subject_id": 2,
+    "topic_id": 307,
+    "exam_number": 7,
+    "text": "Изображения и звук",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "123937",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200070.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-7-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "3.3.1"
+      ],
+      "skill_codes": [],
+      "section": "Изображения и звук",
+      "block": null
+    }
+  },
+  {
+    "id": 200071,
+    "subject_id": 2,
+    "topic_id": 307,
+    "exam_number": 7,
+    "text": "Изображения и звук",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "41",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200071.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-7-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "3.3.1"
+      ],
+      "skill_codes": [],
+      "section": "Изображения и звук",
+      "block": null
+    }
+  },
+  {
+    "id": 200080,
+    "subject_id": 2,
+    "topic_id": 308,
+    "exam_number": 8,
+    "text": "Комбинаторика и кодирование",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "5058",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200080.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-8-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.6.1"
+      ],
+      "skill_codes": [],
+      "section": "Комбинаторика и кодирование",
+      "block": null
+    }
+  },
+  {
+    "id": 200081,
+    "subject_id": 2,
+    "topic_id": 308,
+    "exam_number": 8,
+    "text": "Комбинаторика и кодирование",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "67476",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200081.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-8-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "1.6.1"
+      ],
+      "skill_codes": [],
+      "section": "Комбинаторика и кодирование",
+      "block": null
+    }
+  },
+  {
+    "id": 200090,
+    "subject_id": 2,
+    "topic_id": 309,
+    "exam_number": 9,
+    "text": "Электронные таблицы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "901",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200090.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-9-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "3.4.3"
+      ],
+      "skill_codes": [],
+      "section": "Электронные таблицы",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 9 (ZIP)",
+        "url": "/exam-assets/inf2026-task9.zip"
+      }
+    ]
+  },
+  {
+    "id": 200091,
+    "subject_id": 2,
+    "topic_id": 309,
+    "exam_number": 9,
+    "text": "Электронные таблицы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "273",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200091.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-9-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "3.4.3"
+      ],
+      "skill_codes": [],
+      "section": "Электронные таблицы",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 9 (ZIP)",
+        "url": "/exam-assets/inf2025-task9.zip"
+      }
+    ]
+  },
+  {
+    "id": 200100,
+    "subject_id": 2,
+    "topic_id": 310,
+    "exam_number": 10,
+    "text": "Поиск в тексте",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "13",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200100.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-10-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "3.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Поиск в тексте",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 10 (ZIP)",
+        "url": "/exam-assets/inf2026-task10.zip"
+      }
+    ]
+  },
+  {
+    "id": 200101,
+    "subject_id": 2,
+    "topic_id": 310,
+    "exam_number": 10,
+    "text": "Поиск в тексте",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "103",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200101.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-10-example-1",
+    "analytics_meta": {
+      "level": "basic",
+      "content_codes": [
+        "3.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Поиск в тексте",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 10 (ZIP)",
+        "url": "/exam-assets/inf2025-task10.zip"
+      }
+    ]
+  },
+  {
+    "id": 200110,
+    "subject_id": 2,
+    "topic_id": 311,
+    "exam_number": 11,
+    "text": "Объём информации",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "257",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200110.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-11-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.1.3"
+      ],
+      "skill_codes": [],
+      "section": "Объём информации",
+      "block": null
+    }
+  },
+  {
+    "id": 200111,
+    "subject_id": 2,
+    "topic_id": 311,
+    "exam_number": 11,
+    "text": "Объём информации",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "257",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200111.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-11-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.1.3"
+      ],
+      "skill_codes": [],
+      "section": "Объём информации",
+      "block": null
+    }
+  },
+  {
+    "id": 200120,
+    "subject_id": 2,
+    "topic_id": 312,
+    "exam_number": 12,
+    "text": "Алгоритмический исполнитель",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "999",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200120.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-12-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.6.2"
+      ],
+      "skill_codes": [],
+      "section": "Алгоритмический исполнитель",
+      "block": null
+    }
+  },
+  {
+    "id": 200121,
+    "subject_id": 2,
+    "topic_id": 312,
+    "exam_number": 12,
+    "text": "Алгоритмический исполнитель",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "3051",
+    "explanation": "Исполнитель заменяет старший двоичный разряд и дописывает слева единицу: 2027 − 1024 + 2048 = 3051.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200121-14.png",
+      "/exam-assets/200121-15.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/inf_mr_2026.pdf",
+    "source_id": "inf2026-analysis-example8",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.6.2"
+      ],
+      "skill_codes": [],
+      "section": "Алгоритмический исполнитель",
+      "block": null
+    }
+  },
+  {
+    "id": 200130,
+    "subject_id": 2,
+    "topic_id": 313,
+    "exam_number": 13,
+    "text": "Компьютерные сети",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "191191255254",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200130.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-13-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.2"
+      ],
+      "skill_codes": [],
+      "section": "Компьютерные сети",
+      "block": null
+    }
+  },
+  {
+    "id": 200131,
+    "subject_id": 2,
+    "topic_id": 313,
+    "exam_number": 13,
+    "text": "Компьютерные сети",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "1663",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200131.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-13-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.2"
+      ],
+      "skill_codes": [],
+      "section": "Компьютерные сети",
+      "block": null
+    }
+  },
+  {
+    "id": 200140,
+    "subject_id": 2,
+    "topic_id": 314,
+    "exam_number": 14,
+    "text": "Системы счисления",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "3367",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200140.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-14-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.4.1"
+      ],
+      "skill_codes": [],
+      "section": "Системы счисления",
+      "block": null
+    }
+  },
+  {
+    "id": 200141,
+    "subject_id": 2,
+    "topic_id": 314,
+    "exam_number": 14,
+    "text": "Системы счисления",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "469034148",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200141.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-14-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.4.1"
+      ],
+      "skill_codes": [],
+      "section": "Системы счисления",
+      "block": null
+    }
+  },
+  {
+    "id": 200150,
+    "subject_id": 2,
+    "topic_id": 315,
+    "exam_number": 15,
+    "text": "Логические выражения",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "24",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200150.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-15-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.1"
+      ],
+      "skill_codes": [],
+      "section": "Логические выражения",
+      "block": null
+    }
+  },
+  {
+    "id": 200151,
+    "subject_id": 2,
+    "topic_id": 315,
+    "exam_number": 15,
+    "text": "Логические выражения",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "19",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200151.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-15-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.1"
+      ],
+      "skill_codes": [],
+      "section": "Логические выражения",
+      "block": null
+    }
+  },
+  {
+    "id": 200160,
+    "subject_id": 2,
+    "topic_id": 316,
+    "exam_number": 16,
+    "text": "Рекурсия",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "15588",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200160.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-16-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.3"
+      ],
+      "skill_codes": [],
+      "section": "Рекурсия",
+      "block": null
+    }
+  },
+  {
+    "id": 200161,
+    "subject_id": 2,
+    "topic_id": 316,
+    "exam_number": 16,
+    "text": "Рекурсия",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "4094550",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200161.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-16-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.3"
+      ],
+      "skill_codes": [],
+      "section": "Рекурсия",
+      "block": null
+    }
+  },
+  {
+    "id": 200170,
+    "subject_id": 2,
+    "topic_id": 317,
+    "exam_number": 17,
+    "text": "Обработка последовательности",
+    "type": "table",
+    "options": [],
+    "correct_answer": "150 9930",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200170.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-17-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.7.2"
+      ],
+      "skill_codes": [],
+      "section": "Обработка последовательности",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 17 (ZIP)",
+        "url": "/exam-assets/inf2026-task17.zip"
+      }
+    ],
+    "answer_rows": 1,
+    "answer_columns": 2
+  },
+  {
+    "id": 200171,
+    "subject_id": 2,
+    "topic_id": 317,
+    "exam_number": 17,
+    "text": "Обработка последовательности",
+    "type": "table",
+    "options": [],
+    "correct_answer": "1214 176024",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200171.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-17-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.7.2"
+      ],
+      "skill_codes": [],
+      "section": "Обработка последовательности",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 17 (ZIP)",
+        "url": "/exam-assets/inf2025-task17.zip"
+      }
+    ],
+    "answer_rows": 1,
+    "answer_columns": 2
+  },
+  {
+    "id": 200180,
+    "subject_id": 2,
+    "topic_id": 318,
+    "exam_number": 18,
+    "text": "Динамика в таблицах",
+    "type": "table",
+    "options": [],
+    "correct_answer": "2362 1205",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200180.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-18-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "3.4.3"
+      ],
+      "skill_codes": [],
+      "section": "Динамика в таблицах",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 18 (ZIP)",
+        "url": "/exam-assets/inf2026-task18.zip"
+      }
+    ],
+    "answer_rows": 1,
+    "answer_columns": 2
+  },
+  {
+    "id": 200181,
+    "subject_id": 2,
+    "topic_id": 318,
+    "exam_number": 18,
+    "text": "Динамика в таблицах",
+    "type": "table",
+    "options": [],
+    "correct_answer": "2671 419",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200181.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-18-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "3.4.3"
+      ],
+      "skill_codes": [],
+      "section": "Динамика в таблицах",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 18 (ZIP)",
+        "url": "/exam-assets/inf2025-task18.zip"
+      }
+    ],
+    "answer_rows": 1,
+    "answer_columns": 2
+  },
+  {
+    "id": 200190,
+    "subject_id": 2,
+    "topic_id": 319,
+    "exam_number": 19,
+    "text": "Логическая игра: начало",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "124",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200190.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-19-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Логическая игра: начало",
+      "block": null
+    }
+  },
+  {
+    "id": 200191,
+    "subject_id": 2,
+    "topic_id": 319,
+    "exam_number": 19,
+    "text": "Логическая игра: начало",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "60",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200191.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-19-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Логическая игра: начало",
+      "block": null
+    }
+  },
+  {
+    "id": 200200,
+    "subject_id": 2,
+    "topic_id": 320,
+    "exam_number": 20,
+    "text": "Логическая игра: стратегия",
+    "type": "table",
+    "options": [],
+    "correct_answer": "127 128",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200200.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-20-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Логическая игра: стратегия",
+      "block": null
+    },
+    "answer_rows": 1,
+    "answer_columns": 2
+  },
+  {
+    "id": 200201,
+    "subject_id": 2,
+    "topic_id": 320,
+    "exam_number": 20,
+    "text": "Логическая игра: стратегия",
+    "type": "table",
+    "options": [],
+    "correct_answer": "62 63",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200201.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-20-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Логическая игра: стратегия",
+      "block": null
+    },
+    "answer_rows": 1,
+    "answer_columns": 2
+  },
+  {
+    "id": 200210,
+    "subject_id": 2,
+    "topic_id": 321,
+    "exam_number": 21,
+    "text": "Логическая игра: дерево",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "132",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200210.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-21-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Логическая игра: дерево",
+      "block": null
+    }
+  },
+  {
+    "id": 200211,
+    "subject_id": 2,
+    "topic_id": 321,
+    "exam_number": 21,
+    "text": "Логическая игра: дерево",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "64",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200211.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-21-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Логическая игра: дерево",
+      "block": null
+    }
+  },
+  {
+    "id": 200220,
+    "subject_id": 2,
+    "topic_id": 322,
+    "exam_number": 22,
+    "text": "Параллельные процессы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "12",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200220.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-22-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "3.1.1"
+      ],
+      "skill_codes": [],
+      "section": "Параллельные процессы",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 22 (ZIP)",
+        "url": "/exam-assets/inf2026-task22.zip"
+      }
+    ]
+  },
+  {
+    "id": 200221,
+    "subject_id": 2,
+    "topic_id": 322,
+    "exam_number": 22,
+    "text": "Параллельные процессы",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "5",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200221.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-22-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "3.1.1"
+      ],
+      "skill_codes": [],
+      "section": "Параллельные процессы",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 22 (ZIP)",
+        "url": "/exam-assets/inf2025-task22.zip"
+      }
+    ]
+  },
+  {
+    "id": 200230,
+    "subject_id": 2,
+    "topic_id": 323,
+    "exam_number": 23,
+    "text": "Подсчёт программ",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "68",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200230.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-23-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.6.2"
+      ],
+      "skill_codes": [],
+      "section": "Подсчёт программ",
+      "block": null
+    }
+  },
+  {
+    "id": 200231,
+    "subject_id": 2,
+    "topic_id": 323,
+    "exam_number": 23,
+    "text": "Подсчёт программ",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "36",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200231.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-23-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.6.2"
+      ],
+      "skill_codes": [],
+      "section": "Подсчёт программ",
+      "block": null
+    }
+  },
+  {
+    "id": 200240,
+    "subject_id": 2,
+    "topic_id": 324,
+    "exam_number": 24,
+    "text": "Обработка строк",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "2981",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200240.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-24-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Обработка строк",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 24 (ZIP)",
+        "url": "/exam-assets/inf2026-task24.zip"
+      }
+    ]
+  },
+  {
+    "id": 200241,
+    "subject_id": 2,
+    "topic_id": 324,
+    "exam_number": 24,
+    "text": "Обработка строк",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "154",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200241.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-24-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Обработка строк",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 24 (ZIP)",
+        "url": "/exam-assets/inf2025-task24.zip"
+      }
+    ]
+  },
+  {
+    "id": 200250,
+    "subject_id": 2,
+    "topic_id": 325,
+    "exam_number": 25,
+    "text": "Делители чисел",
+    "type": "table",
+    "options": [],
+    "correct_answer": "800004 400004\n800009 114294\n800013 266674\n800024 400014\n800033 61554",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200250.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-25-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Делители чисел",
+      "block": null
+    },
+    "answer_rows": 5,
+    "answer_columns": 2
+  },
+  {
+    "id": 200251,
+    "subject_id": 2,
+    "topic_id": 325,
+    "exam_number": 25,
+    "text": "Делители чисел",
+    "type": "table",
+    "options": [],
+    "correct_answer": "351261495 183235\n3212614035 1675855\n3412614645 1780185\n3712414275 1936575\n3912414885 2040905",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 1,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200251.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-25-example-2",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.5.2"
+      ],
+      "skill_codes": [],
+      "section": "Делители чисел",
+      "block": null
+    },
+    "answer_rows": 5,
+    "answer_columns": 2
+  },
+  {
+    "id": 200260,
+    "subject_id": 2,
+    "topic_id": 326,
+    "exam_number": 26,
+    "text": "Сортировка и отбор",
+    "type": "table",
+    "options": [],
+    "correct_answer": "564 444",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 2,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200260.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-26-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.6.3"
+      ],
+      "skill_codes": [],
+      "section": "Сортировка и отбор",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 26 (ZIP)",
+        "url": "/exam-assets/inf2026-task26.zip"
+      }
+    ],
+    "answer_rows": 1,
+    "answer_columns": 2,
+    "grading": "pair_partial"
+  },
+  {
+    "id": 200261,
+    "subject_id": 2,
+    "topic_id": 326,
+    "exam_number": 26,
+    "text": "Сортировка и отбор",
+    "type": "table",
+    "options": [],
+    "correct_answer": "52326 635",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 2,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200261.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/inf_11_2025.zip",
+    "source_id": "inf2025-line-26-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.6.3"
+      ],
+      "skill_codes": [],
+      "section": "Сортировка и отбор",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 26 (ZIP)",
+        "url": "/exam-assets/inf2025-task26.zip"
+      }
+    ],
+    "answer_rows": 1,
+    "answer_columns": 2,
+    "grading": "pair_partial"
+  },
+  {
+    "id": 200270,
+    "subject_id": 2,
+    "topic_id": 327,
+    "exam_number": 27,
+    "text": "Кластеризация",
+    "type": "table",
+    "options": [],
+    "correct_answer": "38471 61225\n142058 25299",
+    "explanation": "Ключ ответа приведён в официальной демоверсии ФИПИ. Сопоставьте решение с условием и скачанными файлами.",
+    "points": 2,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200270.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/inf_11_2026.zip",
+    "source_id": "inf2026-line-27-example-1",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.6.3"
+      ],
+      "skill_codes": [],
+      "section": "Кластеризация",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 27 (ZIP)",
+        "url": "/exam-assets/inf2026-task27.zip"
+      }
+    ],
+    "answer_rows": 2,
+    "answer_columns": 2,
+    "grading": "four_partial"
+  },
+  {
+    "id": 200271,
+    "subject_id": 2,
+    "topic_id": 327,
+    "exam_number": 27,
+    "text": "Кластеризация",
+    "type": "table",
+    "options": [],
+    "correct_answer": "44694 69754\n138716 34029",
+    "explanation": "Центры кластеров найдены перебором точек с минимальной суммой расстояний. Затем отобраны звёзды нужных спектральных классов. Проверка: 44694 69754; 138716 34029",
+    "points": 2,
+    "exam_only": true,
+    "statement_images": [
+      "/exam-assets/200271-open.png"
+    ],
+    "source_url": "https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Inf_1_ege2026.zip",
+    "source_id": "inf-open2026-line27",
+    "analytics_meta": {
+      "level": "advanced",
+      "content_codes": [
+        "1.6.3"
+      ],
+      "skill_codes": [],
+      "section": "Кластеризация",
+      "block": null
+    },
+    "attachments": [
+      {
+        "name": "Скачать файлы задания 27 (ZIP)",
+        "url": "/exam-assets/infopen2026-task27.zip"
+      }
+    ],
+    "answer_rows": 2,
+    "answer_columns": 2,
+    "grading": "four_partial"
+  }
+]

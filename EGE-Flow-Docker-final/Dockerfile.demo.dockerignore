@@ -1,0 +1,10 @@
+**
+!backend/
+!backend/*.py
+!backend/requirements-demo.txt
+!frontend/
+!frontend/dist/
+!frontend/dist/**
+!Dockerfile.demo
+!Dockerfile.demo.dockerignore
+!analytics-config.json

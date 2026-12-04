@@ -1,0 +1,44 @@
+name: egeflow-mvp
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: egeflow
+      POSTGRES_USER: egeflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run START-Docker.cmd first}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U egeflow -d egeflow"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.demo
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:8765:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg://egeflow:${POSTGRES_PASSWORD}@db:5432/egeflow
+      DEMO_AUTH: "true"
+      JWT_SECRET: ${JWT_SECRET:?Run START-Docker.cmd first}
+      JWT_ALGORITHM: HS256
+      JWT_ISSUER: egeflow-demo
+      JWT_AUDIENCE: egeflow
+      AUTH_URL: ""
+      ANALYTICS_TOKEN: ${ANALYTICS_TOKEN:-}
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request; o=urllib.request.build_opener(urllib.request.ProxyHandler({})); assert json.load(o.open('http://127.0.0.1:8000/health',timeout=3))['status']=='ok'"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 15s
+volumes:
+  postgres_data:

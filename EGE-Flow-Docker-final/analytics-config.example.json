@@ -1,0 +1,289 @@
+{
+  "kim": {
+    "90001": {
+      "level": "basic",
+      "content_codes": [
+        "6.2"
+      ],
+      "skill_codes": [],
+      "section": "Вероятность",
+      "block": null
+    }
+  },
+  "scales": [
+    {
+      "exam_type": "EGE",
+      "subject_code": "02",
+      "exam_year": 2026,
+      "scale_type": "primary_to_test",
+      "points": [
+        {
+          "primary": 0,
+          "test": 0
+        },
+        {
+          "primary": 1,
+          "test": 6
+        },
+        {
+          "primary": 2,
+          "test": 11
+        },
+        {
+          "primary": 3,
+          "test": 17
+        },
+        {
+          "primary": 4,
+          "test": 22
+        },
+        {
+          "primary": 5,
+          "test": 27
+        },
+        {
+          "primary": 6,
+          "test": 34
+        },
+        {
+          "primary": 7,
+          "test": 40
+        },
+        {
+          "primary": 8,
+          "test": 46
+        },
+        {
+          "primary": 9,
+          "test": 52
+        },
+        {
+          "primary": 10,
+          "test": 58
+        },
+        {
+          "primary": 11,
+          "test": 64
+        },
+        {
+          "primary": 12,
+          "test": 70
+        },
+        {
+          "primary": 13,
+          "test": 72
+        },
+        {
+          "primary": 14,
+          "test": 74
+        },
+        {
+          "primary": 15,
+          "test": 76
+        },
+        {
+          "primary": 16,
+          "test": 78
+        },
+        {
+          "primary": 17,
+          "test": 80
+        },
+        {
+          "primary": 18,
+          "test": 82
+        },
+        {
+          "primary": 19,
+          "test": 84
+        },
+        {
+          "primary": 20,
+          "test": 86
+        },
+        {
+          "primary": 21,
+          "test": 88
+        },
+        {
+          "primary": 22,
+          "test": 90
+        },
+        {
+          "primary": 23,
+          "test": 92
+        },
+        {
+          "primary": 24,
+          "test": 94
+        },
+        {
+          "primary": 25,
+          "test": 95
+        },
+        {
+          "primary": 26,
+          "test": 96
+        },
+        {
+          "primary": 27,
+          "test": 97
+        },
+        {
+          "primary": 28,
+          "test": 98
+        },
+        {
+          "primary": 29,
+          "test": 99
+        },
+        {
+          "primary": 30,
+          "test": 100
+        },
+        {
+          "primary": 31,
+          "test": 100
+        },
+        {
+          "primary": 32,
+          "test": 100
+        }
+      ],
+      "conditions": [],
+      "scale_version": 1,
+      "valid_from": "2026-01-01T00:00:00+00:00"
+    },
+    {
+      "exam_type": "EGE",
+      "subject_code": "25",
+      "exam_year": 2026,
+      "scale_type": "primary_to_test",
+      "points": [
+        {
+          "primary": 0,
+          "test": 0
+        },
+        {
+          "primary": 1,
+          "test": 7
+        },
+        {
+          "primary": 2,
+          "test": 14
+        },
+        {
+          "primary": 3,
+          "test": 20
+        },
+        {
+          "primary": 4,
+          "test": 27
+        },
+        {
+          "primary": 5,
+          "test": 34
+        },
+        {
+          "primary": 6,
+          "test": 40
+        },
+        {
+          "primary": 7,
+          "test": 43
+        },
+        {
+          "primary": 8,
+          "test": 46
+        },
+        {
+          "primary": 9,
+          "test": 48
+        },
+        {
+          "primary": 10,
+          "test": 51
+        },
+        {
+          "primary": 11,
+          "test": 54
+        },
+        {
+          "primary": 12,
+          "test": 56
+        },
+        {
+          "primary": 13,
+          "test": 59
+        },
+        {
+          "primary": 14,
+          "test": 62
+        },
+        {
+          "primary": 15,
+          "test": 64
+        },
+        {
+          "primary": 16,
+          "test": 67
+        },
+        {
+          "primary": 17,
+          "test": 70
+        },
+        {
+          "primary": 18,
+          "test": 72
+        },
+        {
+          "primary": 19,
+          "test": 75
+        },
+        {
+          "primary": 20,
+          "test": 78
+        },
+        {
+          "primary": 21,
+          "test": 80
+        },
+        {
+          "primary": 22,
+          "test": 83
+        },
+        {
+          "primary": 23,
+          "test": 85
+        },
+        {
+          "primary": 24,
+          "test": 88
+        },
+        {
+          "primary": 25,
+          "test": 90
+        },
+        {
+          "primary": 26,
+          "test": 93
+        },
+        {
+          "primary": 27,
+          "test": 95
+        },
+        {
+          "primary": 28,
+          "test": 98
+        },
+        {
+          "primary": 29,
+          "test": 100
+        }
+      ],
+      "conditions": [],
+      "scale_version": 1,
+      "valid_from": "2026-01-01T00:00:00+00:00"
+    }
+  ]
+}
